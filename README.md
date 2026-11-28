@@ -30,4 +30,4 @@ Honestly, we just want to help transform ordinary moments into something extraor
 
 _Made with ❤️ by the Ctrl Alt Del._
 
-In partial fulfillment of the requirements for the degree of Bachelor of Science in Information Technology Web Application Development and Information Management
+In partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science Web Application Development and Information Management
